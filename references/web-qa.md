@@ -1,0 +1,16 @@
+# Web acceptance
+
+1. Identify target routes, states, breakpoints, critical journeys and supported browsers, using local/test data. Run the project build/lint/typecheck/tests when available. For each meaningful route assert a concrete user-visible ready landmark (e.g. heading plus populated table or intentional empty state), not merely HTTP 200 or no network traffic. Include unauthenticated/expired-session behavior when in scope via an authorized fixture.
+2. Inspect real screenshots at representative widths and breakpoint −1 / exact / +1. Default responsive set: 320, 390, 768, 1024, 1440 CSS px, adjusted to supported sizes; document exclusions. Inspect clipping, overlays, sticky regions, table scroll, long/localized content, dark/light modes and text zoom/reflow as relevant. Capture a representative key state, not only the default frame.
+3. Exercise actual user actions, state transitions and effects: pointer and keyboard, focus order and return, validation and error recovery, back/deep link, retry/double-submit, empty/loading/success and data freshness where applicable. A click without an outcome assertion is insufficient.
+4. Use axe for automated coverage and record exact violations, severity, manual-review results and justified exceptions. Check keyboard, visible focus, reading order, contrast, reduced-motion and semantics separately. Record console errors, uncaught exceptions, failed requests and HTTP failures, with route, viewport and reproducible context. Triage expected or third-party errors explicitly; don’t silently ignore them.
+5. Use the project’s tests first. The bundled scanner adds static Chromium snapshots; it does not prove readiness, interaction, or full WCAG conformance. The candidate fixture under `scripts/` demonstrates readiness guards and functional assertions without pretending to be a generic project scanner.
+6. Fix in scope then recheck impacted flows and nearby breakpoints, inspect final rendered output, and report residual issues. Never claim cross-browser/device coverage from Chromium alone.
+
+## Before/after comparison
+
+Capture an existing page before touching it. For a matched pair keep route (including meaningful query or hash), viewport, browser, zoom, theme, locale, fixture data, readiness marker and interaction state the same. Note unavoidable variation instead of accepting it as a visual change. Inspect the paired images and assert that important behavior still works; pixel diffs are optional evidence, not the gate. For a local fix include the affected state and nearest breakpoint boundaries. A new screen has no before image: mark baseline not applicable. If a relevant before image could not be obtained, report the gap separately from the post-change result.
+
+## Optional fixture helper
+
+`scripts/guard.mjs` checks the exact expected URL (including its query and hash) after DOM navigation and again after the caller’s unique, visible ready locator resolves. Pass the canonical URL for the intended state; test deliberate redirects separately. This detects a wrong screen at the check points; it neither blocks navigation nor monitors future transitions. Use only with a trusted page and a project-specific locator, not a generic shell marker.

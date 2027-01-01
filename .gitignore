@@ -1,0 +1,9 @@
+# Runtime dependencies (installed via npm install, not committed)
+scripts/node_modules/
+
+# QA runner output
+ui-qa-results/
+
+# OS / editor noise
+.DS_Store
+*.log

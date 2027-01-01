@@ -1,0 +1,43 @@
+/* Original neutral web starter; adapt to project. */
+:root {
+  --ui-spacing-xs: .25rem;
+  --ui-spacing-sm: .5rem;
+  --ui-spacing-md: .75rem;
+  --ui-spacing-lg: 1rem;
+  --ui-spacing-xl: 1.5rem;
+  --ui-spacing-2xl: 2rem;
+  --ui-spacing-3xl: 3rem;
+  --ui-color-surface: #ffffff;
+  --ui-color-canvas: #f5f7fa;
+  --ui-color-text: #182230;
+  --ui-color-text-muted: #475569;
+  --ui-color-border: #cbd5e1;
+  --ui-color-control-border: #64748b;
+  --ui-color-action: #1754a5;
+  --ui-color-action-text: #ffffff;
+  --ui-color-focus: #1754a5;
+  --ui-color-danger: #a21d27;
+  --ui-color-success: #17683d;
+  --ui-type-body: 1rem;
+  --ui-type-small: .875rem;
+  --ui-type-heading: 1.5rem;
+  --ui-type-title: 2rem;
+  --ui-type-line-height: 1.5;
+  --ui-radius-control: .375rem;
+  --ui-radius-panel: .5rem;
+  --ui-shadow-overlay: 0 8px 24px rgb(15 23 42 / 14%);
+  --ui-size-target-min: 2.75rem;
+  --ui-size-content-max: 75rem;
+  --ui-motion-fast: 150ms;
+  --ui-motion-standard: 220ms;
+  --ui-layout-page-padding: var(--ui-spacing-lg);
+  --ui-layout-section-gap: var(--ui-spacing-2xl);
+  --ui-layout-field-gap: var(--ui-spacing-sm);
+  --ui-layout-panel-padding: var(--ui-spacing-xl);
+}
+@media (min-width: 900px) {
+  :root { --ui-layout-page-padding: var(--ui-spacing-2xl); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --ui-motion-fast: 0ms; --ui-motion-standard: 0ms; }
+}
