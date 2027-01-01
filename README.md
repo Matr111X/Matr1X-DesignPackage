@@ -18,6 +18,42 @@ routed, and verified — one entry point for websites, apps, and dashboards.
 - **Neutral starter tokens** — CSS + JSON tokens explicitly marked as *not* vendor property.
 - **Honest attribution** — a `CREDITS.md` separating original policy from paraphrased vendor guidance and open-source dependencies.
 
+## 🧭 How it works
+
+Every UI task is first classified by intent, then routed to a single design
+authority, then carried through three stages — design → implement → verify:
+
+```mermaid
+flowchart TD
+    A["UI 任务"] --> B{"Intent 分类"}
+    B -->|"新设计 / 重设计"| C["Design 阶段"]
+    B -->|"局部修复"| D["Implement 阶段"]
+    B -->|"截图点评"| E["Critique<br/>只点评不实现"]
+    B -->|"渲染 QA"| F["Verify 阶段"]
+    B -->|"纯后端"| G["不触发 UI 流程"]
+
+    C --> H{"路由 · 选一个<br/>primary authority"}
+    H --> I["Apple HIG"]
+    H --> J["Material 3"]
+    H --> K["Fluent 2"]
+    H --> L["IBM Carbon"]
+    H --> M["Atlassian · 本地"]
+    H --> N["Ant Design"]
+    H --> O["品牌原创"]
+
+    I --> P["Design Contract"]
+    J --> P
+    K --> P
+    L --> P
+    M --> P
+    N --> P
+    O --> P
+
+    P --> D
+    D --> F
+    F --> Q["QA 报告<br/>pass / fail / untested"]
+```
+
 ## 📦 Installation
 
 Requires [Hermes Agent](https://hermes-agent.nousresearch.com/docs). Install the skill into your profile:
