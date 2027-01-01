@@ -67,8 +67,34 @@ node scripts/bump.mjs patch|minor|major
 - `minor` — new references, templates, or features
 - `major` — breaking restructure
 
-## 📄 License & Acknowledgments
+## 🙏 Credits & Acknowledgments
 
-Original content is MIT (`LICENSE`). Third-party design-system paraphrases and
-runtime dependencies retain their own rights — see `CREDITS.md` for the full
-attribution.
+This package layers original policy on top of third-party work. The full record
+is in [`CREDITS.md`](CREDITS.md).
+
+**Design systems paraphrased** (`references/`, each file cites its source):
+
+| System | © | License |
+|---|---|---|
+| Ant Design | Ant UED | MIT |
+| Fluent 2 / Fluent UI | Microsoft | MIT |
+| IBM Carbon | IBM | Apache-2.0 |
+| Material Design 3 | Google | Apache-2.0 |
+| Atlassian Design System | Atlassian | limited (not open source) |
+| Apple HIG | Apple | all rights reserved |
+
+**Design skills routed to** (external, not bundled — © their respective authors
+in the Hermes skill ecosystem): `swiftui-design`, `swiftui-ui-patterns`,
+`swiftui-expert`, `swiftui-pro`, `swiftui-view-refactor`, `swiftui-iphone-duo`,
+`liquid-glass`, `frontend-design`, `design-taste-frontend` (+ the 15 `taste-*`
+sub-skills), `popular-web-designs`, `ui-ux-pro-max`, `sketch`, `claude-design`,
+`design-md`, `dogfood`, `architecture-diagram`, `concept-diagrams`, `excalidraw`,
+`p5js`.
+
+**Runtime deps**: `axe-core` (Deque Systems, MPL-2.0), `playwright` (Microsoft,
+Apache-2.0).
+
+## 📄 License
+
+Original content is MIT (`LICENSE`). Third-party paraphrases and dependencies
+retain their own rights — see `CREDITS.md`.

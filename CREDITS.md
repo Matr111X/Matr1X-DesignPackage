@@ -45,7 +45,8 @@ The QA scripts import these npm packages. They are declared in `scripts/package.
 
 - **Native / Apple:** `swiftui-design`, `swiftui-ui-patterns`, `swiftui-expert`, `swiftui-pro`, `swiftui-view-refactor`, `swiftui-iphone-duo`, `liquid-glass`
 - **Web / craft:** `frontend-design`, `design-taste-frontend`, `popular-web-designs`, `ui-ux-pro-max`, `sketch`, `claude-design`, `design-md`, `dogfood`
-- **Taste sub-skills:** `taste-brand-mark`, `taste-data-picture`, `taste-illustrate`, `taste-image-direction`, `taste-mascot`, `taste-style-*`, and the other `taste-*` entries
-- **Project / platform:** `hermes-agent`, `matr1x-voice-lab`, `matr1x-livecaption`, `macos-appearance-theming`, `p5js`, architecture/concept diagram skills
+- **Taste sub-skills:** `taste-brand-mark`, `taste-data-picture`, `taste-illustrate`, `taste-image-direction`, `taste-mascot`, `taste-style-character`, `taste-style-index`, `taste-style-objects`, `taste-style-operations`, `taste-style-photographic`, `taste-style-print`, `taste-style-signal`, `taste-style-space`, `taste-style-type`, `taste-style-workspace`
+- **Diagram / medium:** `architecture-diagram`, `concept-diagrams`, `excalidraw`, `p5js`
+- **Project / platform:** `hermes-agent`, `matr1x-voice-lab`, `matr1x-livecaption`, `macos-appearance-theming`
 
 If you fork this package, keep this attribution intact.
