@@ -1,7 +1,7 @@
 ---
 name: matr1x-design
 description: Use for UI work. Classify intent before loading resources.
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Matr1X Design
