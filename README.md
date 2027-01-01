@@ -74,14 +74,14 @@ is in [`CREDITS.md`](CREDITS.md).
 
 **Design systems paraphrased** (`references/`, each file cites its source):
 
-| System | © | License |
+| System | Copyright | License |
 |---|---|---|
-| Ant Design | Ant UED | MIT |
-| Fluent 2 / Fluent UI | Microsoft | MIT |
-| IBM Carbon | IBM | Apache-2.0 |
-| Material Design 3 | Google | Apache-2.0 |
-| Atlassian Design System | Atlassian | limited (not open source) |
-| Apple HIG | Apple | all rights reserved |
+| Ant Design | © 2015-present Ant UED | MIT |
+| Fluent 2 / Fluent UI | © Microsoft Corporation | MIT |
+| IBM Carbon | © 2015 IBM Corp. | Apache-2.0 |
+| Material Design 3 | © Google Inc. | Apache-2.0 |
+| Atlassian Design System | © Atlassian Pty Ltd | ADS License (restricted) |
+| Apple HIG | © Apple Inc. | All rights reserved |
 
 **Design skills routed to** (external, not bundled — © their respective authors
 in the Hermes skill ecosystem): `swiftui-design`, `swiftui-ui-patterns`,

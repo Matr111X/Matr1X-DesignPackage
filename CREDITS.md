@@ -1,52 +1,75 @@
-# Credits & Attribution
+# Third-Party Notices & Attribution
 
-This repository (`Matr1X-DesignPackage`) is a design-system skill pack. Its content is **not** a single author's work — it layers original policy on top of third-party design systems and open-source dependencies. This file records exactly what is original, what is paraphrased from whom, and what is referenced but not included.
+Copyright and license information for every third-party component referenced,
+paraphrased, or depended upon by **Matr1X-DesignPackage**. Where a standard
+[SPDX](https://spdx.org/licenses/) identifier exists it is used; vendor terms
+without an SPDX entry use a `LicenseRef-` identifier.
 
-## 1 · Original content (© Matr1X)
+This file is the complete list: anything not named here is original to this
+package and covered by the repository `LICENSE` (MIT).
 
-Written for this package and covered by the repository `LICENSE` (MIT):
+## 1 · Design systems (paraphrased reference material)
 
-- `SKILL.md` — workflow and stage definitions
-- `references/routing.md`, `references/decision-rules.md`, `references/design-stage.md`
-- `references/implementation.md`, `references/conflicts.md`, `references/trigger-acceptance.md`
-- `references/layout-patterns.md`, `references/tokens.md`, `references/ai-workflows.md`
-- `references/qa-protocol.md`, `references/web-qa.md`, `references/native-qa.md`, `references/runner.md`
-- `templates/design-contract.md`, `templates/profile-routing-policy.md`, `templates/qa-report.md`
-- `assets/tokens.css`, `assets/tokens.json` (explicitly marked *"Original neutral starter, not official vendor tokens"*)
-- `scripts/*.mjs` (the QA runner itself — but see §3 for its runtime dependencies)
+The `references/` files named below are **original paraphrases** of each
+vendor's published guidance — condensed for routing decisions, not copies of
+the vendors' documentation, branding, fonts, icons, or code. Each file cites
+its source URL and review date at the top. The paraphrases are **unmodified**
+from their first publication in this package.
 
-## 2 · Paraphrased third-party design systems
+| File | System | Copyright | License (SPDX) | License text | Source |
+|---|---|---|---|---|---|
+| `references/ant-design.md` | Ant Design | Copyright (c) 2015-present Ant UED, https://xtech.antfin.com/ | MIT | https://opensource.org/licenses/MIT | https://ant.design/docs/spec/layout/ |
+| `references/fluent-2.md` | Fluent 2 / Fluent UI | Copyright (c) Microsoft Corporation | MIT | https://opensource.org/licenses/MIT | https://fluent2.microsoft.design/layout |
+| `references/carbon.md` | IBM Carbon | Copyright 2015 IBM Corp. | Apache-2.0 | https://www.apache.org/licenses/LICENSE-2.0 | https://www.carbondesignsystem.com/ |
+| `references/material-3.md` | Material Design 3 | Copyright Google Inc. | Apache-2.0 | https://www.apache.org/licenses/LICENSE-2.0 | https://m3.material.io/ |
+| `references/atlassian.md` | Atlassian Design System | © Atlassian Pty Ltd | LicenseRef-Atlassian-Design-System | https://atlassian.design/license | https://atlassian.design/foundations/spacing/ |
+| `references/apple-hig.md` | Apple Human Interface Guidelines | © Apple Inc. | LicenseRef-Apple-HIG (all rights reserved) | https://developer.apple.com/design/human-interface-guidelines/ | https://developer.apple.com/design/human-interface-guidelines/layout |
 
-The files below contain **paraphrased summaries** of each vendor's official guidance, written as reference material for routing decisions. They are **not** copies of the official documentation, and none of the vendors' branding, fonts, icons, or code is reproduced here. Each file cites its source URL and review date at the top.
+### Non-open-source restrictions
 
-| File | Source | Copyright / license |
-|---|---|---|
-| `references/ant-design.md` | [Ant Design](https://ant.design/) — layout | © 2015-present Ant UED · MIT |
-| `references/fluent-2.md` | [Fluent 2 / Fluent UI](https://fluent2.microsoft.design/) — layout | © Microsoft Corporation · MIT |
-| `references/carbon.md` | [IBM Carbon](https://www.carbondesignsystem.com/) — spacing | © IBM Corp. · Apache-2.0 (trademarks excluded) |
-| `references/material-3.md` | [Material Design 3](https://m3.material.io/) — canonical layouts | © Google · Apache-2.0 (components) |
-| `references/atlassian.md` | [Atlassian Design System](https://atlassian.design/) — spacing | © Atlassian Pty Ltd · limited, non-exclusive license (not open source) |
-| `references/apple-hig.md` | [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/layout) — layout | © Apple Inc. · all rights reserved (not open source) |
+- **Atlassian Design System** — governed by the *Atlassian Design System
+  License Agreement* (https://atlassian.design/license). The grant is limited
+  to building Add-Ons that interoperate with Atlassian software, and the
+  agreement **prohibits modification, derivative works, and redistribution** of
+  the design system. The `references/atlassian.md` summary is a personal design
+  reference; this repository does **not** redistribute the Atlassian Design
+  System and conveys no rights to it. Review the agreement before any
+  commercial reuse or if the summary is ever expanded toward reproduction.
+- **Apple HIG** — © Apple Inc., all rights reserved. Apple's Human Interface
+  Guidelines and trademarks remain Apple's property and are governed by Apple's
+  site terms. `references/apple-hig.md` is a personal reference only.
 
-> **Note on Atlassian and Apple:** these two are **not** open source. Their guidance is summarized here only as a personal design reference. If you reuse or republish this package in a product, review the upstream terms — Atlassian's design license carries an attribution requirement, and Apple's HIG and trademarks remain Apple's property.
+## 2 · Runtime dependencies (npm)
 
-## 3 · Runtime dependencies (not bundled in this repo)
+Declared in `scripts/package.json`, installed via `npm install`. Their source
+is **not committed** to this repository (`scripts/node_modules/` is
+git-ignored), so the license texts are **not reproduced here**; each package
+ships its own `LICENSE` (and `NOTICE`/`THIRD-PARTY-NOTICES` where applicable)
+on install.
 
-The QA scripts import these npm packages. They are declared in `scripts/package.json` and installed via `npm install`; their source is **not** committed to this repository (`scripts/node_modules/` is git-ignored), and each package ships its own license.
+| Package | Version | Copyright | License (SPDX) | License text |
+|---|---|---|---|---|
+| `axe-core` | 4.14.1 | Copyright (c) Deque Systems, Inc. | MPL-2.0 | https://www.mozilla.org/MPL/2.0/ |
+| `playwright` | 1.66.1 | Portions Copyright (c) Microsoft Corporation; Portions Copyright 2017 Google Inc. | Apache-2.0 | https://www.apache.org/licenses/LICENSE-2.0 |
 
-| Package | Version | Author | License |
-|---|---|---|---|
-| `axe-core` | 4.14.1 | [Deque Systems](https://github.com/dequelabs/axe-core) | MPL-2.0 |
-| `playwright` | 1.66.1 | [Microsoft](https://github.com/microsoft/playwright) | Apache-2.0 |
+## 3 · External skills (referenced, not bundled)
 
-## 4 · External Hermes skills (referenced, not included)
-
-`references/routing.md` routes certain tasks to skills that live in the Hermes agent ecosystem (Nous Research and the broader skill catalog). These are **pointers, not bundled content** — this package contains none of their text, and they remain the work of their respective authors:
+`references/routing.md` routes tasks to skills in the Hermes agent ecosystem
+(Nous Research and the broader skill catalog). These are pointers only — this
+package contains none of their content, and each remains the work of its
+respective authors:
 
 - **Native / Apple:** `swiftui-design`, `swiftui-ui-patterns`, `swiftui-expert`, `swiftui-pro`, `swiftui-view-refactor`, `swiftui-iphone-duo`, `liquid-glass`
 - **Web / craft:** `frontend-design`, `design-taste-frontend`, `popular-web-designs`, `ui-ux-pro-max`, `sketch`, `claude-design`, `design-md`, `dogfood`
 - **Taste sub-skills:** `taste-brand-mark`, `taste-data-picture`, `taste-illustrate`, `taste-image-direction`, `taste-mascot`, `taste-style-character`, `taste-style-index`, `taste-style-objects`, `taste-style-operations`, `taste-style-photographic`, `taste-style-print`, `taste-style-signal`, `taste-style-space`, `taste-style-type`, `taste-style-workspace`
 - **Diagram / medium:** `architecture-diagram`, `concept-diagrams`, `excalidraw`, `p5js`
 - **Project / platform:** `hermes-agent`, `matr1x-voice-lab`, `matr1x-livecaption`, `macos-appearance-theming`
+
+## 4 · Original content
+
+Everything not named above — the `SKILL.md` workflow, `references/routing.md`
+and the routing/decision/QA/implementation references, `templates/`, the
+neutral starter tokens in `assets/`, and the QA scripts in `scripts/*.mjs` —
+is original to this package and covered by the repository `LICENSE` (MIT).
 
 If you fork this package, keep this attribution intact.
