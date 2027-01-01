@@ -25,33 +25,29 @@ authority, then carried through three stages — design → implement → verify
 
 ```mermaid
 flowchart TD
-    A["UI 任务"] --> B{"Intent 分类"}
-    B -->|"新设计 / 重设计"| C["Design 阶段"]
-    B -->|"局部修复"| D["Implement 阶段"]
-    B -->|"截图点评"| E["Critique<br/>只点评不实现"]
-    B -->|"渲染 QA"| F["Verify 阶段"]
-    B -->|"纯后端"| G["不触发 UI 流程"]
+    A["UI task"] --> B{"Classify intent"}
 
-    C --> H{"路由 · 选一个<br/>primary authority"}
+    B -->|"new design / redesign"| C["Design stage"]
+    B -->|"scoped fix"| D["Implement stage"]
+    B -->|"screenshot critique"| E["Critique only"]
+    B -->|"rendered QA"| F["Verify stage"]
+    B -->|"pure backend"| G["No UI workflow"]
+
+    C --> H{"Route · pick one<br/>primary authority"}
+
     H --> I["Apple HIG"]
     H --> J["Material 3"]
     H --> K["Fluent 2"]
     H --> L["IBM Carbon"]
-    H --> M["Atlassian · 本地"]
+    H --> M["Atlassian · local only"]
     H --> N["Ant Design"]
-    H --> O["品牌原创"]
+    H --> O["Brand / original"]
 
-    I --> P["Design Contract"]
-    J --> P
-    K --> P
-    L --> P
-    M --> P
-    N --> P
-    O --> P
+    I & J & K & L & M & N & O --> P["Design contract"]
 
     P --> D
     D --> F
-    F --> Q["QA 报告<br/>pass / fail / untested"]
+    F --> Q["QA report<br/>pass / fail / untested"]
 ```
 
 ## 📦 Installation
