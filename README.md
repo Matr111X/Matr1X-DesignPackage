@@ -80,8 +80,12 @@ is in [`CREDITS.md`](CREDITS.md).
 | Fluent 2 / Fluent UI | © Microsoft Corporation | MIT |
 | IBM Carbon | © 2015 IBM Corp. | Apache-2.0 |
 | Material Design 3 | © Google Inc. | Apache-2.0 |
-| Atlassian Design System | © Atlassian Pty Ltd | ADS License (restricted) |
-| Apple HIG | © Apple Inc. | All rights reserved |
+| Atlassian Design System | © Atlassian Pty Ltd | ADS License · *local only* |
+| Apple HIG | © Apple Inc. | All rights reserved · *local only* |
+
+> Atlassian Design System and Apple HIG are non-open-source; their paraphrases
+> are **not published** in this repository (kept in the author's local skill
+> only). See `CREDITS.md` §1.
 
 **Design skills routed to** (external, not bundled — © their respective authors
 in the Hermes skill ecosystem): `swiftui-design`, `swiftui-ui-patterns`,

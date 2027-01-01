@@ -7,3 +7,7 @@ ui-qa-results/
 # OS / editor noise
 .DS_Store
 *.log
+
+# Non-open-source references (local-only, not published)
+references/atlassian.md
+references/apple-hig.md

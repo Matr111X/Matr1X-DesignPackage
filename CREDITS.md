@@ -16,28 +16,34 @@ the vendors' documentation, branding, fonts, icons, or code. Each file cites
 its source URL and review date at the top. The paraphrases are **unmodified**
 from their first publication in this package.
 
+### In this repository (open source)
+
 | File | System | Copyright | License (SPDX) | License text | Source |
 |---|---|---|---|---|---|
 | `references/ant-design.md` | Ant Design | Copyright (c) 2015-present Ant UED, https://xtech.antfin.com/ | MIT | https://opensource.org/licenses/MIT | https://ant.design/docs/spec/layout/ |
 | `references/fluent-2.md` | Fluent 2 / Fluent UI | Copyright (c) Microsoft Corporation | MIT | https://opensource.org/licenses/MIT | https://fluent2.microsoft.design/layout |
 | `references/carbon.md` | IBM Carbon | Copyright 2015 IBM Corp. | Apache-2.0 | https://www.apache.org/licenses/LICENSE-2.0 | https://www.carbondesignsystem.com/ |
 | `references/material-3.md` | Material Design 3 | Copyright Google Inc. | Apache-2.0 | https://www.apache.org/licenses/LICENSE-2.0 | https://m3.material.io/ |
+
+### Local-only (not in this repository)
+
+The following two references paraphrase **non-open-source** guidance and are
+**kept out of this public repository** for licensing reasons. They exist only
+in the author's local skill copy
+(`~/.hermes/skills/matr1x-design/references/`) and are excluded by
+`scripts/sync.mjs` and `.gitignore`.
+
+| File | System | Copyright | License (SPDX) | License text | Source |
+|---|---|---|---|---|---|
 | `references/atlassian.md` | Atlassian Design System | © Atlassian Pty Ltd | LicenseRef-Atlassian-Design-System | https://atlassian.design/license | https://atlassian.design/foundations/spacing/ |
 | `references/apple-hig.md` | Apple Human Interface Guidelines | © Apple Inc. | LicenseRef-Apple-HIG (all rights reserved) | https://developer.apple.com/design/human-interface-guidelines/ | https://developer.apple.com/design/human-interface-guidelines/layout |
 
-### Non-open-source restrictions
-
-- **Atlassian Design System** — governed by the *Atlassian Design System
-  License Agreement* (https://atlassian.design/license). The grant is limited
-  to building Add-Ons that interoperate with Atlassian software, and the
-  agreement **prohibits modification, derivative works, and redistribution** of
-  the design system. The `references/atlassian.md` summary is a personal design
-  reference; this repository does **not** redistribute the Atlassian Design
-  System and conveys no rights to it. Review the agreement before any
-  commercial reuse or if the summary is ever expanded toward reproduction.
-- **Apple HIG** — © Apple Inc., all rights reserved. Apple's Human Interface
-  Guidelines and trademarks remain Apple's property and are governed by Apple's
-  site terms. `references/apple-hig.md` is a personal reference only.
+**Why local-only:** the *Atlassian Design System License Agreement*
+(https://atlassian.design/license) authorizes use only for Add-Ons that
+interoperate with Atlassian software, and it **prohibits modification,
+derivative works, and redistribution**. Apple's Human Interface Guidelines and
+trademarks remain © Apple Inc., all rights reserved, governed by Apple's site
+terms. These two summaries are personal references, so they are not published.
 
 ## 2 · Runtime dependencies (npm)
 

@@ -29,11 +29,12 @@ This license applies **only** to the original content authored for this package
 property of their respective rightsholders:
 
 1. The paraphrased third-party design-system summaries in `references/`
-   (`ant-design.md`, `fluent-2.md`, `carbon.md`, `material-3.md`,
-   `atlassian.md`, `apple-hig.md`) — copyrights and terms as listed in
-   `CREDITS.md` §2.
+   (`ant-design.md`, `fluent-2.md`, `carbon.md`, `material-3.md`) —
+   copyrights and terms as listed in `CREDITS.md` §1. The two non-open-source
+   references (`atlassian.md`, `apple-hig.md`) are **not** distributed in this
+   repository; they remain local-only.
 2. The runtime npm dependencies (`axe-core` by Deque Systems, `playwright` by
    Microsoft) — installed via `npm install` under their own licenses, as
-   listed in `CREDITS.md` §3.
+   listed in `CREDITS.md` §2.
 
 Refer to `CREDITS.md` for the full attribution record.
