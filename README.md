@@ -24,6 +24,7 @@ Every UI task is first classified by intent, then routed to a single design
 authority, then carried through three stages — design → implement → verify:
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontSize": "14px", "lineColor": "#64748b", "fontFamily": "ui-sans-serif, system-ui, sans-serif"}}}%%
 flowchart TD
     A["UI task"] --> B{"Classify intent"}
 
@@ -48,6 +49,20 @@ flowchart TD
     P --> D
     D --> F
     F --> Q["QA report<br/>pass / fail / untested"]
+
+    classDef entry fill:#1754a5,stroke:#1754a5,color:#ffffff,font-weight:bold;
+    classDef stage fill:#eef4ff,stroke:#1754a5,color:#182230;
+    classDef decision fill:#fff7e6,stroke:#b45309,color:#182230;
+    classDef system fill:#f5f7fa,stroke:#64748b,color:#182230;
+    classDef terminal fill:#fef2f2,stroke:#b91c1c,color:#182230;
+    classDef result fill:#ecfdf5,stroke:#047857,color:#182230;
+
+    class A entry;
+    class B,H decision;
+    class C,D,F stage;
+    class I,J,K,L,M,N,O system;
+    class E,G terminal;
+    class P,Q result;
 ```
 
 ## 📦 Installation
