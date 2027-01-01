@@ -75,6 +75,39 @@ cp -R Matr1X-DesignPackage ~/.hermes/skills/matr1x-design
 
 > 仓库不带 `scripts/node_modules/` —— 依赖在 `scripts/package.json` 里声明，按需安装。
 
+## 🤖 Agent 安装提示词
+
+在新电脑上，把下面这段贴给 Hermes 来安装并配置本包：
+
+```text
+帮我在新电脑上安装并配置我的 UI 设计规范 skill（Matr1X Design Package），装好后它就是所有界面工作的统一入口。
+
+## 安装步骤
+
+1. 克隆公开仓库到 skills 目录（去掉 .git，避免污染）：
+   git clone https://github.com/Matr111X/Matr1X-DesignPackage /tmp/matr1x-design
+   rsync -a --exclude='.git/' /tmp/matr1x-design/ ~/.hermes/skills/matr1x-design/
+   rm -rf /tmp/matr1x-design
+
+2. 安装 QA runner 依赖（需要 Node >= 20）：
+   cd ~/.hermes/skills/matr1x-design/scripts && npm install
+
+3. 验证安装：
+   npm test
+   预期 core.test.mjs 和 qa.test.mjs 两个文件都通过。
+
+## 一个必须知道的点
+
+- local-only 文件：references/atlassian.md 和 references/apple-hig.md 是故意不进公开仓库的（非开源许可原因）。装完后它们缺失是正常的；这台电脑若需要，就从旧电脑的 ~/.hermes/skills/matr1x-design/references/ 手动拷过来，不需要就跳过，不影响使用。
+
+## 使用约定（以后长期生效）
+
+- 所有网站 / App / Dashboard / 前端界面改动或评审，第一步只加载 matr1x-design 这一个 skill（skill_view(name='matr1x-design')），按它的 intent 分类表路由到对应阶段，不要在同一批预载其他 UI skill。
+- 纯后端任务不触发这个 skill。
+
+装完把验证结果告诉我。
+```
+
 ## 🚀 快速开始
 
 QA runner 对一个运行中的站点做多宽度检查并跑 axe-core 规则：

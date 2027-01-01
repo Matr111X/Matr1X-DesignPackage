@@ -78,6 +78,39 @@ cp -R Matr1X-DesignPackage ~/.hermes/skills/matr1x-design
 > The repo ships without `scripts/node_modules/` — dependencies are declared
 > in `scripts/package.json` and installed on demand.
 
+## 🤖 Agent onboarding prompt
+
+Paste this into Hermes on a new machine to install and configure the package:
+
+```text
+Install and configure my UI design-spec skill (Matr1X Design Package) on this machine. It becomes the single entry point for all UI work.
+
+## Install
+
+1. Clone the public repo into the skills dir (drop .git to avoid pollution):
+   git clone https://github.com/Matr111X/Matr1X-DesignPackage /tmp/matr1x-design
+   rsync -a --exclude='.git/' /tmp/matr1x-design/ ~/.hermes/skills/matr1x-design/
+   rm -rf /tmp/matr1x-design
+
+2. Install the QA runner deps (Node >= 20):
+   cd ~/.hermes/skills/matr1x-design/scripts && npm install
+
+3. Verify:
+   npm test
+   Both core.test.mjs and qa.test.mjs should pass.
+
+## One thing to know
+
+- Local-only files: references/atlassian.md and references/apple-hig.md are intentionally absent from the public repo (non-open-source licensing). Their absence after install is expected; copy them from the old machine's ~/.hermes/skills/matr1x-design/references/ only if needed, otherwise skip.
+
+## Usage conventions (long-term)
+
+- For any website / app / dashboard / frontend change or review, load only matr1x-design first (skill_view(name='matr1x-design')), route by its intent table, and do not preload other UI skills in the same batch.
+- Pure backend tasks do not trigger this skill.
+
+Report the verification result when done.
+```
+
 ## 🚀 Quick Start
 
 The QA runner audits a running site across widths and against axe-core rules:
